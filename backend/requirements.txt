@@ -1,23 +1,23 @@
 fastapi==0.111.0
 uvicorn[standard]==0.22.0
 pydantic==2.8.2
-python-multipart==0.0.9
+python-multipart==0.0.18
 
 Flask==3.0.3
-Flask-Cors==4.0.1
+Flask-Cors==6.0.0
 
-python-socketio==5.11.3
-python-jose==3.3.0
+python-socketio==5.14.0
+python-jose==3.4.0
 passlib[bcrypt]==1.7.4
 
-requests==2.32.3
-aiohttp==3.9.5
+requests==2.32.4
+aiohttp==3.13.3
 sqlalchemy==2.0.31
 alembic==1.13.2
 peewee==3.17.6
 peewee-migrate==1.12.2
 psycopg2-binary==2.9.9
-PyMySQL==1.1.1
+PyMySQL==1.1.2
 bcrypt==4.1.3
 SQLAlchemy
 pymongo
@@ -33,17 +33,17 @@ anthropic
 google-generativeai==0.5.4
 tiktoken
 
-langchain==0.2.6
-langchain-community==0.2.6
+langchain==0.3.0.dev1
+langchain-community==0.3.27
 langchain-chroma==0.1.2
 
 fake-useragent==1.5.1
 chromadb==0.5.4
 sentence-transformers==3.0.1
-pypdf==4.2.0
+pypdf==6.4.0
 docx2txt==0.8
 python-pptx==0.6.23
-unstructured==0.14.10
+unstructured==0.18.26
 Markdown==3.6
 pypandoc==1.13
 pandas==2.2.2
@@ -62,7 +62,7 @@ rank-bm25==0.2.2
 faster-whisper==1.0.2
 
 PyJWT[crypto]==2.8.0
-authlib==1.3.1
+authlib==1.6.5
 
 black==24.4.2
 langfuse==2.38.0
